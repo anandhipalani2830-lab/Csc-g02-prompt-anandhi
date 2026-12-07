@@ -1,58 +1,75 @@
-# My Prompt Engineering Handbook
-By Anandhi
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CS-C-G02 | Prompt Engineering</title>
+<style>
+  body{font-family:Arial,sans-serif;background:#f3e8ff;margin:0;padding:0}
+  header{background:#6a1b9a;color:white;text-align:center;padding:30px 15px}
+  header h1{margin:0;font-size:28px}
+  header p{margin:5px 0 0}
+  .box{background:white;margin:15px;padding:20px;border-radius:15px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
+  h2{color:#6a1b9a}
+  .formula{background:#fff3cd;padding:12px;border-radius:10px;text-align:center;font-weight:bold}
+  footer{text-align:center;padding:15px;color:#666}
+</style>
+</head>
+<body>
 
-## 1. What is Prompt Engineering?
-Prompt Engineering is the art of asking the right question to AI.
-The way we ask decides the quality of the answer.
-If we ask clearly, we get a clear answer.
+<header>
+  <h1>CS-C-G02 - Prompt Engineering Handbook</h1>
+  <p>By Anandhi | Prompt Engineering Notes</p>
+</header>
 
-## 2. What Should a Good Prompt Have?
-1. Role - Who should AI act as?
-2. Task - What should AI do?
-3. Context - Why do we need it?
-4. Format - How should the answer look?
+<div class="box">
+  <h2>1. What is Prompt Engineering?</h2>
+  <p>Prompt Engineering is the technique of asking the correct question / instruction to AI.</p>
+  <p><b>Good Prompt = Good Answer, Bad Prompt = Bad Answer</b></p>
+</div>
 
-## 3. Types of Prompts
+<div class="box">
+  <h2>2. Why is it Important?</h2>
+  <ul>
+    <li>We can use AI correctly for our work</li>
+    <li>It saves time</li>
+    <li>We get accurate, clear and useful answers</li>
+    <li>Useful for Coding, Writing, Study and Projects</li>
+  </ul>
+</div>
 
-### A) Zero-Shot Prompt
-Asking directly without giving any example.
-Example:
-> Translate "Vanakkam" to English.
+<div class="box">
+  <h2>3. Structure of a Good Prompt</h2>
+  <ul>
+    <li><b>Role:</b> You are a teacher</li>
+    <li><b>Task:</b> Explain photosynthesis</li>
+    <li><b>Context:</b> For a 10th standard student</li>
+    <li><b>Format:</b> In bullet points</li>
+  </ul>
+  <div class="formula">Role + Task + Context + Format = Perfect Prompt</div>
+</div>
 
-### B) Few-Shot Prompt
-Giving 2-3 examples and then asking.
-Example:
-> Apple - Fruit
-> Book - Object
-> Cat - ?
+<div class="box">
+  <h2>4. Types of Prompts</h2>
+  <ul>
+    <li><b>Zero-shot:</b> Asking directly without any example</li>
+    <li><b>One-shot:</b> Asking with one example</li>
+    <li><b>Few-shot:</b> Asking with 2-3 examples</li>
+    <li><b>Chain-of-Thought:</b> Asking to think step-by-step</li>
+  </ul>
+</div>
 
-### C) Role Prompt
-Giving a role to AI.
-Example:
-> Act like a Tamil teacher and explain Tamil grammar to me in simple words.
+<div class="box">
+  <h2>5. Golden Rules</h2>
+  <ul>
+    <li>Ask clearly and shortly</li>
+    <li>Ask only one task in one prompt</li>
+    <li>If the answer is wrong, refine the prompt again</li>
+    <li>Always check what AI says</li>
+  </ul>
+</div>
 
-### D) Chain-of-Thought Prompt
-Asking AI to think step by step.
-Example:
-> If 5 apples cost 100 rupees, how much for 12 apples? Explain step by step.
+<footer>Made by Anandhi | CS-C-G02</footer>
 
-## 4. Bad Prompt vs Good Prompt
-
-Bad Prompt:
-> Tell me about project
-
-Good Prompt:
-> Act like a college professor and explain Prompt Engineering to me in 5 points, in simple English.
-
-## 5. Best Practices
-1. Don't ask short, ask clearly
-2. Ask only one task in one prompt
-3. Give examples
-4. If answer is wrong, try again with a better prompt
-
-## 6. My Learning
-From this project, I learned how to use AI correctly.
-I understood that if we change the prompt, the answer also changes.
-
-## Conclusion
-Prompt Engineering is a skill. The more we practice, the better we become.
+</body>
+</html>
